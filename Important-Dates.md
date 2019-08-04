@@ -1,3 +1,2 @@
-# Sprint #1
+http://teaching.csse.uwa.edu.au/units/CITS3200/timetable.html
 
-![](https://drive.google.com/file/d/1Wen6GAWd9i4wzaWKUbmslS5RLLcWlSk4/view?usp=sharing)
