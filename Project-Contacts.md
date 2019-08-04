@@ -10,16 +10,6 @@
 
 **Website:** https://research-repository.uwa.edu.au/en/persons/ron-jones
 
-# Mentor
-
-### Allen Azemia
-
-**Company:** Readify
-
-**Email:** allen.azemia@readify.net
-
-**Website:** https://readify.net/
-
 # Auditor
 
 ### Sumayyah Ahmad
@@ -29,3 +19,13 @@
 **Phone:** 9266 3882
 
 **Email:** sumayyah.ahmad@uwa.edu.au
+
+# Mentor
+
+### Allen Azemia
+
+**Company:** Readify
+
+**Email:** allen.azemia@readify.net
+
+**Website:** https://readify.net/
