@@ -1,4 +1,4 @@
-# Team
+# :smiley: Team :smiley:
 
 ### Alex Varano: 22268701@student.uwa.edu.au
 
